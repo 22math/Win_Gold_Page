@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Page</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-image: url('2winpage.png'); /* Le nom de ton PNG */
+      background-size: cover;       /* L’image prend tout l’écran */
+      background-position: center;  /* Centrée */
+      background-repeat: no-repeat; /* Pas de répétition */
+    }
+  </style>
+</head>
+<body>
+</body>
+</html>
